@@ -1,0 +1,23 @@
+# Java & Maven
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Docker Compose logs
+.docker-compose/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# HTTP Client (Onde ficam os seus logs de teste com seus IDs)
+.idea/httpRequests/

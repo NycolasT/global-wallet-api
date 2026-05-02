@@ -1,0 +1,32 @@
+### Criar a Primeira Conta (Origem)
+POST http://127.0.0.1:8080/api/v1/transfers/accounts
+Content-Type: application/json
+
+{
+  "ownerName": "Alastor Sender",
+  "amount": 1000.00,
+  "currency": "USD"
+}
+
+### Criar a Segunda Conta (Destino)
+POST http://127.0.0.1:8080/api/v1/transfers/accounts
+Content-Type: application/json
+
+{
+  "ownerName": "Alastor Receiver",
+  "amount": 0.00,
+  "currency": "EUR"
+}
+
+
+### Realizar Transferência Internacional (USD para EUR)
+#transfers example --> delete this line afterwards
+POST http://127.0.0.1:8080/api/v1/
+Content-Type: application/json
+
+{
+  "fromAccountId": "UUID_SENDER",
+  "toAccountId": "UUID_RECEIVER",
+  "amount": 100.00,
+  "currency": "USD"
+}

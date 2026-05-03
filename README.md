@@ -56,7 +56,7 @@ Thanks to **Spring Boot Docker Compose Support**, the database spins up automati
 
 1.  **Clone the repository:**
     ```bash
-    git clone [https://github.com/your-username/global-wallet-api.git](https://github.com/your-username/global-wallet-api.git)
+    git clone [https://github.com/your-username/global-wallet-api.git](https://github.com/NycolasT/global-wallet-api.git)
     ```
 2.  **Run the application:**
     Open the project in your IDE and run `GlobalWalletApiApplication.java` or use the Maven wrapper:
